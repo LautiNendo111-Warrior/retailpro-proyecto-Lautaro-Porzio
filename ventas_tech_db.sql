@@ -1,7 +1,7 @@
 
 USE Ventas_Tech_DB;
 
-USE Ventas_Tech_DB;
+
 GO
 
 -- === SECCIÓN 1: DROP ===
